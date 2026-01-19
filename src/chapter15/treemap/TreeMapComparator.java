@@ -11,7 +11,7 @@ public class TreeMapComparator {
 		TreeMap<String, Integer> scoreMap = new TreeMap<>(Comparator.reverseOrder());
 
 		
-		scoreMap.put(1003, 66);
+		scoreMap.put("김", 66);
 		scoreMap.put(1002, 26);
 		scoreMap.put(1001, 77);
 		
